@@ -1,0 +1,4 @@
+outs:
+- md5: 11111111111111111111111111111111.dir
+  hash: md5
+  path: mini_pack

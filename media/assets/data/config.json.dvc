@@ -1,0 +1,5 @@
+outs:
+- md5: ce18e9e2c40fd4004f15248c29a87441
+  size: 35
+  hash: md5
+  path: config.json
